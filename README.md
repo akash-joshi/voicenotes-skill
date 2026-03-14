@@ -4,9 +4,13 @@ A skill that connects AI agents to the [Voicenotes](https://voicenotes.com) API 
 
 Works with any AI agent that can read markdown and execute curl commands (Claude Code, OpenClaw, custom agents, etc.). 
 
-## Usage
+## Install
 
-Give your agent access to `SKILL.md` — it contains everything the agent needs to interact with the Voicenotes API, including endpoint documentation, request examples, and response formats.
+```bash
+npx skills add akash-joshi/voicenotes-skill
+```
+
+Or manually copy `SKILL.md` into your agent's skills directory.
 
 ## Setup
 

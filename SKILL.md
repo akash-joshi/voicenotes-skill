@@ -1,17 +1,6 @@
 ---
 name: voicenotes
-description: This official skill from the Voicenotes team gives OpenClaw access to new APIs and the ability to search semantically, retrieve full transcripts, filter by tags or date range and create text notes — all through natural conversation.
-
-homepage: https://voicenotes.com
-metadata:
-  openclaw:
-    emoji: "📝"
-    requires:
-      env:
-        - VOICENOTES_API_KEY
-      bins:
-        - curl
-    primaryEnv: VOICENOTES_API_KEY
+description: Search, retrieve and create notes in Voicenotes — semantic search, full transcripts, tag/date filtering, and text note creation through natural conversation.
 ---
 
 # voicenotes
